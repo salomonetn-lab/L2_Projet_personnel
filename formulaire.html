@@ -1,0 +1,101 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="fr" lang="fr">
+<head>
+  <title>Formulaire de démonstration</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <link rel="stylesheet" type="text/css" href="style_tp1.css" media="all" />
+  <link rel="stylesheet" type="text/css" href="formulaire.css" media="all" />
+</head>
+<body>
+  <div class="page">
+    <h1>Formulaire de démonstration</h1>
+    <p>
+      Cet exercice montre les champs, les groupes, les étiquettes et les boutons
+      d’un formulaire XHTML. Il n’y a pas de traitement serveur : n’entrez pas
+      de véritables coordonnées.
+    </p>
+
+    <form action="#" method="get">
+      <fieldset>
+        <legend>Vos coordonnées</legend>
+
+        <div class="champ">
+          <label for="nom" accesskey="1">Quel est votre nom ?</label>
+          <input type="text" name="nom" id="nom" tabindex="10" />
+        </div>
+
+        <div class="champ">
+          <label for="prenom" accesskey="2">Quel est votre prénom ?</label>
+          <input type="text" name="prenom" id="prenom" tabindex="20" />
+        </div>
+
+        <div class="champ">
+          <label for="email" accesskey="3">Quelle est votre adresse e-mail ?</label>
+          <input type="text" name="email" id="email" tabindex="30" />
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Votre souhait</legend>
+        <p>Quel souhait aimeriez-vous voir exaucé ?</p>
+
+        <div class="choix">
+          <input type="radio" name="souhait" value="riche" id="riche" tabindex="40" />
+          <label for="riche">Être riche</label>
+        </div>
+        <div class="choix">
+          <input type="radio" name="souhait" value="celebre" id="celebre" tabindex="50" />
+          <label for="celebre">Être célèbre</label>
+        </div>
+        <div class="choix">
+          <input type="radio" name="souhait" value="intelligent" id="intelligent" tabindex="60" />
+          <label for="intelligent">Être intelligent</label>
+        </div>
+        <div class="choix">
+          <input type="radio" name="souhait" value="autre" id="autre" tabindex="70" />
+          <label for="autre">Autre</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Vos préférences</legend>
+
+        <div class="champ">
+          <label for="sujet">Quel sujet vous intéresse le plus ?</label>
+          <select name="sujet" id="sujet" tabindex="80">
+            <option value="" selected="selected">Choisissez un sujet</option>
+            <option value="html">HTML et XHTML</option>
+            <option value="css">CSS</option>
+            <option value="web">Création de sites web</option>
+          </select>
+        </div>
+
+        <p>Quels éléments souhaitez-vous approfondir ?</p>
+        <div class="choix">
+          <input type="checkbox" name="notions" value="listes" id="listes" tabindex="90" />
+          <label for="listes">Les listes</label>
+        </div>
+        <div class="choix">
+          <input type="checkbox" name="notions" value="formulaires" id="formulaires" tabindex="100" />
+          <label for="formulaires">Les formulaires</label>
+        </div>
+        <div class="choix">
+          <input type="checkbox" name="notions" value="mise-en-page" id="mise-en-page" tabindex="110" />
+          <label for="mise-en-page">La mise en page CSS</label>
+        </div>
+
+        <div class="champ">
+          <label for="ameliorer">Comment améliorer ce site ?</label>
+          <textarea name="ameliorer" id="ameliorer" rows="5" cols="40" tabindex="120"></textarea>
+        </div>
+      </fieldset>
+
+      <p class="actions">
+        <input type="submit" value="Envoyer" tabindex="130" />
+        <input type="reset" value="Effacer" tabindex="140" />
+      </p>
+    </form>
+  </div>
+</body>
+</html>

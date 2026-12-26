@@ -1,0 +1,69 @@
+fieldset {
+  margin: 20px 0;
+  padding: 18px;
+  border: 1px solid #aab9c5;
+}
+
+legend {
+  padding: 0 8px;
+  color: #334b5c;
+  font-weight: bold;
+}
+
+.champ {
+  margin: 14px 0;
+}
+
+.champ label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.champ input,
+.champ select,
+.champ textarea {
+  max-width: 100%;
+  padding: 8px;
+  border: 1px solid #9aaab5;
+  font: inherit;
+}
+
+.champ input,
+.champ select {
+  width: min(100%, 360px);
+}
+
+.champ textarea {
+  display: block;
+  width: min(100%, 520px);
+  resize: vertical;
+}
+
+.choix {
+  margin: 8px 0;
+}
+
+.choix input {
+  margin-right: 8px;
+}
+
+.actions input {
+  margin-right: 8px;
+  padding: 9px 16px;
+  border: 1px solid #334b5c;
+  color: #fff;
+  background: #334b5c;
+  cursor: pointer;
+}
+
+.actions input[type="reset"] {
+  color: #17212b;
+  background: #eef3f8;
+}
+
+.actions input:hover,
+.actions input:focus {
+  outline: 2px solid #4b78b8;
+  outline-offset: 2px;
+}

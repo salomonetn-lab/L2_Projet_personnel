@@ -1,0 +1,266 @@
+
+/* STYLES GÉNÉRAUX DE PRÉSENTATION */
+h1 {
+  margin-left: 30px;
+}
+
+h2 {
+  text-indent: 20px;
+  font-family: Arial, Verdana, "Times New Roman", serif;
+}
+
+em {
+  background-color: yellow;
+}
+
+.sommaire {
+  width: 220px;
+  border: 1px solid #999999;
+  padding: 8px 25px;
+  background-color: #f2f2f2;
+}
+
+.sommaire li {
+  margin: 4px 0;
+}
+
+strong {
+  color: red;
+}
+
+a {
+  color: blue;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* DÉCORATION DES LISTES */
+
+.pas_de_retrait {
+  list-style-position: inside;
+}
+
+.retrait {
+  list-style-position: outside;
+}
+
+/* Listes à puces non ordonnées */
+.cercle {
+  list-style-type: circle;
+}
+
+.carre {
+  list-style-type: square;
+}
+
+.rien {
+  list-style-type: none;
+}
+
+/* Listes à puces ordonnées */
+.commence_a_zero {
+  list-style-type: decimal-leading-zero;
+}
+
+.lettres_minuscules {
+  list-style-type: lower-alpha;
+}
+
+.chiffres_romains {
+  list-style-type: upper-roman;
+}
+
+.lettres_grecques {
+  list-style-type: lower-greek;
+}
+
+/* Puces personnalisées avec image (décommenter si dossier.png existe)
+ul.perso {
+  list-style-image: url("dossier.png");
+}
+*/
+
+/* MISE EN BOÎTE : DIMENSIONS, OVERFLOW ET MARGES            */
+
+.boite {
+  width: 250px;
+  height: 100px;
+  border: 1px solid black;
+  text-align: justify;
+  padding: 8px;
+  margin-bottom: 20px;
+}
+ 
+.coupe {
+  overflow: hidden;
+}
+
+.barres_defilement {
+  overflow: scroll;
+}
+
+.auto {
+  overflow: auto;
+}
+
+/* Centrage d'un bloc */
+.centre {
+  width: 350px;
+  border: 1px solid black;
+  text-align: justify;
+  padding: 12px;
+  margin: auto;
+  margin-bottom: 20px;
+}
+
+/* POSITIONNEMENT RELATIF ET ABSOLU */
+.bloc-relatif {
+  position: relative;
+  min-height: 100px;
+  margin: 20px 0;
+  padding: 16px;
+  border: 2px solid #334b5c;
+  background: #eef3f8;
+}
+
+.bloc-absolu {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 8px;
+  color: white;
+  background: #4b78b8;
+}
+
+/* POSITIONNEMENT FIXE DANS LA FENÊTRE DE LA FRAME */
+.repere-fixe {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 2;
+  margin: 0;
+  padding: 8px 12px;
+  color: white;
+  background: #334b5c;
+  border-radius: 4px;
+}
+
+/* FLOTTANT ET EFFACEMENT DU FLOTTANT */
+.exemple-flottant {
+  min-height: 130px;
+  padding: 12px;
+  border: 1px solid #aab9c5;
+}
+
+.bloc-flottant {
+  float: left;
+  width: 120px;
+  height: 72px;
+  margin: 0 14px 10px 0;
+  padding: 10px;
+  color: white;
+  background: #4b78b8;
+}
+
+.efface-flottant {
+  clear: both;
+}
+
+/* AJOUTS PERSONNELS */
+.ma-liste {
+  list-style-type: square;
+  margin-left: 30px;
+}
+
+.ma-liste ul {
+  list-style-type: circle;
+  margin-top: 5px;
+}
+
+.ma-liste li {
+  margin: 5px 0;
+}
+
+.note-personnelle {
+  width: 280px;
+  padding: 10px;
+  border: 2px dashed #4b78b8;
+  background-color: #eef3f8;
+}
+
+.planning {
+  list-style-type: decimal-leading-zero;
+  margin-left: 30px;
+}
+
+.planning li {
+  margin: 6px 0;
+}
+
+.mes-projets {
+  list-style-type: square;
+  width: 350px;
+  padding: 10px 35px;
+  border: 1px solid #aab9c5;
+  background-color: #f8fafb;
+}
+
+.mes-projets li {
+  margin: 5px 0;
+}
+
+.ma-citation {
+  width: 350px;
+  margin: 10px 0 20px 30px;
+  padding: 12px;
+  border-left: 5px solid #4b78b8;
+  background-color: #eef3f8;
+  font-style: italic;
+}
+
+.ma-citation p {
+  margin: 0;
+}
+
+.retour-haut {
+  margin-top: 20px;
+  text-align: right;
+}
+
+/* SUPERPOSITION DES BLOCS AVEC Z-INDEX */
+.zone-superposition {
+  position: relative;
+  height: 120px;
+  margin: 20px 0;
+}
+
+.calque {
+  position: absolute;
+  width: 190px;
+  min-height: 70px;
+  padding: 12px;
+  border: 2px solid #334b5c;
+}
+
+.calque-arriere {
+  top: 0;
+  left: 0;
+  z-index: 1;
+  background: #dce5eb;
+}
+
+.calque-avant {
+  top: 28px;
+  left: 90px;
+  z-index: 2;
+  background: #b7cde5;
+}
+
+@media (max-width: 480px) {
+  .calque-avant {
+    left: 48px;
+  }
+}

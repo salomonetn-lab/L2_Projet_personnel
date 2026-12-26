@@ -1,0 +1,251 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="fr" lang="fr">
+<head>
+  <title>TP N°3 : Listes à puces et mise en boîte</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <link rel="stylesheet" type="text/css" href="style_tp3.css" media="all" />
+</head>
+<body>
+
+  <a id="haut"></a>
+  <h1>TP N°3 : Listes à puces et mise en boîte</h1>
+
+  <p><strong>Sommaire :</strong></p>
+  <ul class="sommaire">
+    <li><a href="#listes">Les listes</a></li>
+    <li><a href="#boites">La mise en boîte</a></li>
+    <li><a href="#position">Le positionnement</a></li>
+    <li><a href="#mes-ajouts">Mes petits ajouts</a></li>
+  </ul>
+  
+  <!-- PARTIE 1 : LES DIFFÉRENTS TYPES DE LISTES (XHTML)         -->
+
+  <h2 id="listes">1. Les listes de base</h2>
+
+  <p><strong>Liste non ordonnée :</strong></p>
+  <ul>
+    <li>Fraises</li>
+    <li>Framboises</li>
+    <li>Cerises</li>
+  </ul>
+
+  <p><strong>Liste ordonnée :</strong></p>
+  <ol>
+    <li>Je me lève</li>
+    <li>Je mange et je bois</li>
+    <li>Je retourne me coucher</li>
+  </ol>
+
+  <p><strong>Liste de définitions :</strong></p>
+  <dl>
+    <dt>Chat</dt>
+    <dd>Animal à 4 pattes qui fait "Miaou !"</dd>
+    <dt>Chien</dt>
+    <dd>Animal à 4 pattes qui fait "Ouaf Ouaf !"</dd>
+    <dt>Prof de maths</dt>
+    <dd>Personne qui enseigne des choses que personne ne comprend</dd>
+  </dl>
+
+  
+  <!-- PARTIE 2 : DÉCORER LES LISTES (CSS)                       -->
+  
+  <h2>2. Retrait des listes (list-style-position)</h2>
+
+  <p>Voici une liste avec retrait (par défaut) :</p>
+  <ul class="retrait">
+    <li>Liste<br/>à puces</li>
+    <li>Vous pouvez voir<br />que le texte est décalé sur la droite</li>
+    <li>Ligne 1<br />Ligne 2</li>
+  </ul>
+
+  <p>Voici une liste sans retrait :</p>
+  <ul class="pas_de_retrait">
+    <li>Liste<br />à puces</li>
+    <li>Ligne 1<br />Ligne 2</li>
+    <li>Vous pouvez voir<br />que le texte n'est pas décalé sur la droite</li>
+  </ul>
+
+  <h2>3. Représentation de la puce (list-style-type)</h2>
+
+  <p>Liste non ordonnée sans modification (= <em>disc</em>) :</p>
+  <ul>
+    <li>Liste</li>
+    <li>à</li>
+    <li>puces</li>
+  </ul>
+
+  <p>Avec <em>circle</em> :</p>
+  <ul class="cercle">
+    <li>Liste</li>
+    <li>à</li>
+    <li>puces</li>
+  </ul>
+
+  <p>Avec <em>square</em> :</p>
+  <ul class="carre">
+    <li>Liste</li>
+    <li>à</li>
+    <li>puces</li>
+  </ul>
+
+  <p>Avec <em>none</em> (sans puces) :</p>
+  <ul class="rien">
+    <li>Liste</li>
+    <li>à</li>
+    <li>puces</li>
+  </ul>
+
+  <p>Liste ordonnée sans modification (= <em>decimal</em>) :</p>
+  <ol>
+    <li>Un</li>
+    <li>Deux</li>
+    <li>Trois</li>
+    <li>Quatre</li>
+  </ol>
+
+  <p>Avec <em>decimal-leading-zero</em> (<strong>Ne fonctionne pas sous IE</strong>) :</p>
+  <ol class="commence_a_zero">
+    <li>Un</li>
+    <li>Deux</li>
+    <li>Trois</li>
+    <li>Quatre</li>
+  </ol>
+
+  <p>Avec <em>lower-alpha</em> :</p>
+  <ol class="lettres_minuscules">
+    <li>Un</li>
+    <li>Deux</li>
+    <li>Trois</li>
+    <li>Quatre</li>
+  </ol>
+
+  <p>Avec <em>upper-roman</em> :</p>
+  <ol class="chiffres_romains">
+    <li>Un</li>
+    <li>Deux</li>
+    <li>Trois</li>
+    <li>Quatre</li>
+  </ol>
+
+  <p>Avec <em>lower-greek</em> (<strong>Ne fonctionne pas sous IE</strong>) :</p>
+  <ol class="lettres_grecques">
+    <li>Un</li>
+    <li>Deux</li>
+    <li>Trois</li>
+    <li>Quatre</li>
+  </ol>
+
+  
+  <!-- PARTIE 3 : MISE EN BOÎTE (OVERFLOW, MARGES, CENTRAGE)     -->
+  <h2 id="boites">4. Mise en boîte : overflow, marges et centrage</h2>
+
+  <p class="boite coupe">
+    <strong>Overflow hidden :</strong> Ceci est un long paragraphe de démonstration pour montrer comment le texte est coupé net lorsqu'il dépasse les dimensions fixes de 250px par 100px définies en CSS.
+  </p>
+
+  <p class="boite barres_defilement">
+    <strong>Overflow scroll :</strong> Ceci est un long paragraphe de démonstration pour montrer l'apparition systématique de barres de défilement autour du bloc de 250px par 100px.
+  </p>
+
+  <p class="boite auto">
+    <strong>Overflow auto :</strong> Ceci est un long paragraphe de démonstration où le navigateur décide automatiquement d'afficher une barre de défilement uniquement si le contenu dépasse.
+  </p>
+
+  <p class="centre">
+    <strong>Bloc centré :</strong> Ce paragraphe possède une largeur fixe de 350px, une bordure noire, une marge intérieure (padding) de 12px et est centré horizontalement grâce à <em>margin: auto</em>.
+  </p>
+
+  
+  <!-- PARTIE 4 : POSITIONNEMENT DES BLOCS (CSS)                -->
+  <h2 id="position">5. Le positionnement en CSS</h2>
+
+  <p>
+    Les exemples suivants montrent le positionnement relatif, absolu et fixe,
+    ainsi que le placement flottant et la superposition avec <em>z-index</em>.
+  </p>
+
+  <h3>Position relative et position absolue</h3>
+  <div class="bloc-relatif">
+    Bloc parent en position relative
+    <span class="bloc-absolu">Bloc enfant absolu</span>
+  </div>
+
+  <h3>Position fixe</h3>
+  <p>
+    Le petit repère bleu reste en bas à droite de cette frame lorsque son
+    contenu défile.
+  </p>
+  <p class="repere-fixe">Repère fixe</p>
+
+  <h3>Placement flottant et propriété clear</h3>
+  <div class="exemple-flottant">
+    <div class="bloc-flottant">Bloc flottant</div>
+    <p>
+      Le texte de ce paragraphe s’écoule autour du bloc flottant. La propriété
+      <em>float</em> permet de placer un bloc à gauche ou à droite du contenu.
+    </p>
+    <p class="efface-flottant">
+      Ce paragraphe commence sous le bloc flottant grâce à
+      <em>clear: both</em>.
+    </p>
+  </div>
+
+  <h3>Superposition avec z-index</h3>
+  <div class="zone-superposition">
+    <div class="calque calque-arriere">Calque 1</div>
+    <div class="calque calque-avant">Calque 2 au premier plan</div>
+  </div>
+
+  <h2 id="mes-ajouts">6. Mes ajouts personnels</h2>
+  <p>
+    J’ai ajouté quelques exemples pour présenter ma formation et mes loisirs.
+  </p>
+
+  <h3>Ma formation</h3>
+  <ul class="ma-liste">
+    <li>Mes matières principales
+      <ul>
+        <li>Réseaux informatique</li>
+        <li>Système d’exploitation</li>
+        <li>Développement web</li>
+      </ul>
+    </li>
+    <li>Mes loisirs
+      <ul>
+        <li>Apprendre l’informatique</li>
+        <li>Écouter de la musique</li>
+        <li>Faire du sport</li>
+      </ul>
+    </li>
+  </ul>
+
+  <p class="note-personnelle">
+    Je suis en formation réseau, mobilité et sécurité.
+  </p>
+
+  <h3>Mon planning de la semaine</h3>
+  <ol class="planning">
+    <li>Lundi : cours de réseaux</li>
+    <li>Mercredi : TP de développement web</li>
+    <li>Vendredi : révision des cours</li>
+  </ol>
+
+  <h3>Mes petits projets</h3>
+  <ul class="mes-projets">
+    <li>Créer mon propre CV en HTML</li>
+    <li>Apprendre à organiser un site avec plusieurs pages</li>
+    <li>Essayer de faire un mini formulaire</li>
+  </ul>
+
+  <h3>Une phrase qui me motive</h3>
+  <blockquote class="ma-citation">
+    <p>« Petit à petit, je comprends mieux l’informatique. »</p>
+  </blockquote>
+
+  <p class="retour-haut">
+    <a href="#haut">Retour en haut</a>
+  </p>
+
+</body>
+</html>
